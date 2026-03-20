@@ -1,0 +1,65 @@
+﻿{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "http://example.com/hotel-reservation.schema.json",
+  "title": "HotelReservation",
+  "type": "object",
+  "properties": {
+    "reservationId": {
+      "type": "string",
+      "minLength": 6
+    },
+    "guestName": {
+      "type": "string",
+      "minLength": 3
+    },
+    "email": {
+      "type": "string",
+      "format": "email"
+    },
+    "checkInDate": {
+      "type": "string",
+      "format": "date"
+    },
+    "checkOutDate": {
+      "type": "string",
+      "format": "date"
+    },
+    "roomType": {
+      "type": "string",
+      "enum": [ "Single", "Double" ]
+    },
+    "guests": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 2
+    },
+    "extras": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "type": {
+            "type": "string",
+            "enum": [ "Breakfast", "Parking", "Spa" ]
+          },
+          "price": {
+            "type": "number",
+            "exclusiveMinimum": 0
+          }
+        },
+        "required": [ "type", "price" ],
+        "additionalProperties": false
+      }
+    }
+  },
+  "required": [
+    "reservationId",
+    "guestName",
+    "email",
+    "checkInDate",
+    "checkOutDate",
+    "roomType",
+    "guests"
+  ],
+  "additionalProperties": false
+}

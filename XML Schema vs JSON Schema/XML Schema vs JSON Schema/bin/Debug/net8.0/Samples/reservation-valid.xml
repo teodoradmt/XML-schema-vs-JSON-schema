@@ -1,0 +1,20 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Reservation xmlns="http://example.com/hotel">
+	<ReservationId>RES123</ReservationId>
+	<GuestName>Ivan Ivanov</GuestName>
+	<Email>ivan.ivanov@example.com</Email>
+	<CheckInDate>2025-12-20</CheckInDate>
+	<CheckOutDate>2025-12-25</CheckOutDate>
+	<RoomType>Single</RoomType>
+	<Guests>1</Guests>
+	<Extras>
+		<Extra>
+			<Type>Breakfast</Type>
+			<Price>15.50</Price>
+		</Extra>
+		<Extra>
+			<Type>Parking</Type>
+			<Price>10.00</Price>
+		</Extra>
+	</Extras>
+</Reservation>

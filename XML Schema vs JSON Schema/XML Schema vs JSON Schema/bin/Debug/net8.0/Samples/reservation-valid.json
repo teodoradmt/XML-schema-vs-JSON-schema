@@ -1,0 +1,19 @@
+{
+  "reservationId": "RES123",
+  "guestName": "Ivan Ivanov",
+  "email": "ivan.ivanov@example.com",
+  "checkInDate": "2025-12-20",
+  "checkOutDate": "2025-12-25",
+  "roomType": "Double",
+  "guests": 2,
+  "extras": [
+    {
+      "type": "Breakfast",
+      "price": 15.5
+    },
+    {
+      "type": "Parking",
+      "price": 10
+    }
+  ]
+}

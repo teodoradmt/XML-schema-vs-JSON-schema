@@ -1,0 +1,17 @@
+{
+  "reservationId": "R1",
+  "guestName": "Iv",
+  "email": "invalid-email",
+  "checkInDate": "2025-12-20",
+  "checkOutDate": "2025-12-22",
+  "roomType": "Triple",
+  "guests": 0,
+  "extras": [
+    {
+      "type": "Pool",
+      "price": -5,
+      "extraField": "not allowed"
+    }
+  ],
+  "unknownProperty": 123
+}

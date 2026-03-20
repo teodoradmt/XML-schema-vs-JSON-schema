@@ -1,0 +1,52 @@
+D:\Uni\VIISem\ПРС\XML Schema vs JSON Schema\XML Schema vs JSON Schema\bin\Debug\net8.0\XML Schema vs JSON Schema.exe
+D:\Uni\VIISem\ПРС\XML Schema vs JSON Schema\XML Schema vs JSON Schema\bin\Debug\net8.0\Samples\reservation-invalid.json
+D:\Uni\VIISem\ПРС\XML Schema vs JSON Schema\XML Schema vs JSON Schema\bin\Debug\net8.0\Samples\reservation-invalid.xml
+D:\Uni\VIISem\ПРС\XML Schema vs JSON Schema\XML Schema vs JSON Schema\bin\Debug\net8.0\Samples\reservation-valid.json
+D:\Uni\VIISem\ПРС\XML Schema vs JSON Schema\XML Schema vs JSON Schema\bin\Debug\net8.0\Samples\reservation-valid.xml
+D:\Uni\VIISem\ПРС\XML Schema vs JSON Schema\XML Schema vs JSON Schema\bin\Debug\net8.0\Schemas\hotel-reservation.schema.json
+D:\Uni\VIISem\ПРС\XML Schema vs JSON Schema\XML Schema vs JSON Schema\bin\Debug\net8.0\Schemas\hotel-reservation.xsd
+D:\Uni\VIISem\ПРС\XML Schema vs JSON Schema\XML Schema vs JSON Schema\bin\Debug\net8.0\XML Schema vs JSON Schema.deps.json
+D:\Uni\VIISem\ПРС\XML Schema vs JSON Schema\XML Schema vs JSON Schema\bin\Debug\net8.0\XML Schema vs JSON Schema.runtimeconfig.json
+D:\Uni\VIISem\ПРС\XML Schema vs JSON Schema\XML Schema vs JSON Schema\bin\Debug\net8.0\XML Schema vs JSON Schema.dll
+D:\Uni\VIISem\ПРС\XML Schema vs JSON Schema\XML Schema vs JSON Schema\bin\Debug\net8.0\XML Schema vs JSON Schema.pdb
+D:\Uni\VIISem\ПРС\XML Schema vs JSON Schema\XML Schema vs JSON Schema\bin\Debug\net8.0\Humanizer.dll
+D:\Uni\VIISem\ПРС\XML Schema vs JSON Schema\XML Schema vs JSON Schema\bin\Debug\net8.0\Json.More.dll
+D:\Uni\VIISem\ПРС\XML Schema vs JSON Schema\XML Schema vs JSON Schema\bin\Debug\net8.0\JsonPointer.Net.dll
+D:\Uni\VIISem\ПРС\XML Schema vs JSON Schema\XML Schema vs JSON Schema\bin\Debug\net8.0\JsonSchema.Net.dll
+D:\Uni\VIISem\ПРС\XML Schema vs JSON Schema\XML Schema vs JSON Schema\obj\Debug\net8.0\XML Schema vs JSON Schema.csproj.AssemblyReference.cache
+D:\Uni\VIISem\ПРС\XML Schema vs JSON Schema\XML Schema vs JSON Schema\obj\Debug\net8.0\XML Schema vs JSON Schema.GeneratedMSBuildEditorConfig.editorconfig
+D:\Uni\VIISem\ПРС\XML Schema vs JSON Schema\XML Schema vs JSON Schema\obj\Debug\net8.0\XML Schema vs JSON Schema.AssemblyInfoInputs.cache
+D:\Uni\VIISem\ПРС\XML Schema vs JSON Schema\XML Schema vs JSON Schema\obj\Debug\net8.0\XML Schema vs JSON Schema.AssemblyInfo.cs
+D:\Uni\VIISem\ПРС\XML Schema vs JSON Schema\XML Schema vs JSON Schema\obj\Debug\net8.0\XML Schema vs JSON Schema.csproj.CoreCompileInputs.cache
+D:\Uni\VIISem\ПРС\XML Schema vs JSON Schema\XML Schema vs JSON Schema\obj\Debug\net8.0\XML Sche.3436991E.Up2Date
+D:\Uni\VIISem\ПРС\XML Schema vs JSON Schema\XML Schema vs JSON Schema\obj\Debug\net8.0\XML Schema vs JSON Schema.dll
+D:\Uni\VIISem\ПРС\XML Schema vs JSON Schema\XML Schema vs JSON Schema\obj\Debug\net8.0\refint\XML Schema vs JSON Schema.dll
+D:\Uni\VIISem\ПРС\XML Schema vs JSON Schema\XML Schema vs JSON Schema\obj\Debug\net8.0\XML Schema vs JSON Schema.pdb
+D:\Uni\VIISem\ПРС\XML Schema vs JSON Schema\XML Schema vs JSON Schema\obj\Debug\net8.0\XML Schema vs JSON Schema.genruntimeconfig.cache
+D:\Uni\VIISem\ПРС\XML Schema vs JSON Schema\XML Schema vs JSON Schema\obj\Debug\net8.0\ref\XML Schema vs JSON Schema.dll
+D:\To keep\Uni\VIISem\ПРС\ПРС_КГ_ТеодораДимитрова_40\XML Schema vs JSON Schema\XML Schema vs JSON Schema\bin\Debug\net8.0\XML Schema vs JSON Schema.exe
+D:\To keep\Uni\VIISem\ПРС\ПРС_КГ_ТеодораДимитрова_40\XML Schema vs JSON Schema\XML Schema vs JSON Schema\bin\Debug\net8.0\Samples\reservation-invalid.json
+D:\To keep\Uni\VIISem\ПРС\ПРС_КГ_ТеодораДимитрова_40\XML Schema vs JSON Schema\XML Schema vs JSON Schema\bin\Debug\net8.0\Samples\reservation-invalid.xml
+D:\To keep\Uni\VIISem\ПРС\ПРС_КГ_ТеодораДимитрова_40\XML Schema vs JSON Schema\XML Schema vs JSON Schema\bin\Debug\net8.0\Samples\reservation-valid.json
+D:\To keep\Uni\VIISem\ПРС\ПРС_КГ_ТеодораДимитрова_40\XML Schema vs JSON Schema\XML Schema vs JSON Schema\bin\Debug\net8.0\Samples\reservation-valid.xml
+D:\To keep\Uni\VIISem\ПРС\ПРС_КГ_ТеодораДимитрова_40\XML Schema vs JSON Schema\XML Schema vs JSON Schema\bin\Debug\net8.0\Schemas\hotel-reservation.schema.json
+D:\To keep\Uni\VIISem\ПРС\ПРС_КГ_ТеодораДимитрова_40\XML Schema vs JSON Schema\XML Schema vs JSON Schema\bin\Debug\net8.0\Schemas\hotel-reservation.xsd
+D:\To keep\Uni\VIISem\ПРС\ПРС_КГ_ТеодораДимитрова_40\XML Schema vs JSON Schema\XML Schema vs JSON Schema\bin\Debug\net8.0\XML Schema vs JSON Schema.deps.json
+D:\To keep\Uni\VIISem\ПРС\ПРС_КГ_ТеодораДимитрова_40\XML Schema vs JSON Schema\XML Schema vs JSON Schema\bin\Debug\net8.0\XML Schema vs JSON Schema.runtimeconfig.json
+D:\To keep\Uni\VIISem\ПРС\ПРС_КГ_ТеодораДимитрова_40\XML Schema vs JSON Schema\XML Schema vs JSON Schema\bin\Debug\net8.0\XML Schema vs JSON Schema.dll
+D:\To keep\Uni\VIISem\ПРС\ПРС_КГ_ТеодораДимитрова_40\XML Schema vs JSON Schema\XML Schema vs JSON Schema\bin\Debug\net8.0\XML Schema vs JSON Schema.pdb
+D:\To keep\Uni\VIISem\ПРС\ПРС_КГ_ТеодораДимитрова_40\XML Schema vs JSON Schema\XML Schema vs JSON Schema\bin\Debug\net8.0\Humanizer.dll
+D:\To keep\Uni\VIISem\ПРС\ПРС_КГ_ТеодораДимитрова_40\XML Schema vs JSON Schema\XML Schema vs JSON Schema\bin\Debug\net8.0\Json.More.dll
+D:\To keep\Uni\VIISem\ПРС\ПРС_КГ_ТеодораДимитрова_40\XML Schema vs JSON Schema\XML Schema vs JSON Schema\bin\Debug\net8.0\JsonPointer.Net.dll
+D:\To keep\Uni\VIISem\ПРС\ПРС_КГ_ТеодораДимитрова_40\XML Schema vs JSON Schema\XML Schema vs JSON Schema\bin\Debug\net8.0\JsonSchema.Net.dll
+D:\To keep\Uni\VIISem\ПРС\ПРС_КГ_ТеодораДимитрова_40\XML Schema vs JSON Schema\XML Schema vs JSON Schema\obj\Debug\net8.0\XML Schema vs JSON Schema.csproj.AssemblyReference.cache
+D:\To keep\Uni\VIISem\ПРС\ПРС_КГ_ТеодораДимитрова_40\XML Schema vs JSON Schema\XML Schema vs JSON Schema\obj\Debug\net8.0\XML Schema vs JSON Schema.GeneratedMSBuildEditorConfig.editorconfig
+D:\To keep\Uni\VIISem\ПРС\ПРС_КГ_ТеодораДимитрова_40\XML Schema vs JSON Schema\XML Schema vs JSON Schema\obj\Debug\net8.0\XML Schema vs JSON Schema.AssemblyInfoInputs.cache
+D:\To keep\Uni\VIISem\ПРС\ПРС_КГ_ТеодораДимитрова_40\XML Schema vs JSON Schema\XML Schema vs JSON Schema\obj\Debug\net8.0\XML Schema vs JSON Schema.AssemblyInfo.cs
+D:\To keep\Uni\VIISem\ПРС\ПРС_КГ_ТеодораДимитрова_40\XML Schema vs JSON Schema\XML Schema vs JSON Schema\obj\Debug\net8.0\XML Schema vs JSON Schema.csproj.CoreCompileInputs.cache
+D:\To keep\Uni\VIISem\ПРС\ПРС_КГ_ТеодораДимитрова_40\XML Schema vs JSON Schema\XML Schema vs JSON Schema\obj\Debug\net8.0\XML Sche.3436991E.Up2Date
+D:\To keep\Uni\VIISem\ПРС\ПРС_КГ_ТеодораДимитрова_40\XML Schema vs JSON Schema\XML Schema vs JSON Schema\obj\Debug\net8.0\XML Schema vs JSON Schema.dll
+D:\To keep\Uni\VIISem\ПРС\ПРС_КГ_ТеодораДимитрова_40\XML Schema vs JSON Schema\XML Schema vs JSON Schema\obj\Debug\net8.0\refint\XML Schema vs JSON Schema.dll
+D:\To keep\Uni\VIISem\ПРС\ПРС_КГ_ТеодораДимитрова_40\XML Schema vs JSON Schema\XML Schema vs JSON Schema\obj\Debug\net8.0\XML Schema vs JSON Schema.pdb
+D:\To keep\Uni\VIISem\ПРС\ПРС_КГ_ТеодораДимитрова_40\XML Schema vs JSON Schema\XML Schema vs JSON Schema\obj\Debug\net8.0\XML Schema vs JSON Schema.genruntimeconfig.cache
+D:\To keep\Uni\VIISem\ПРС\ПРС_КГ_ТеодораДимитрова_40\XML Schema vs JSON Schema\XML Schema vs JSON Schema\obj\Debug\net8.0\ref\XML Schema vs JSON Schema.dll
